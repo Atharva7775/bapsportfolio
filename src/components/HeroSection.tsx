@@ -1,7 +1,52 @@
 
 import { ArrowRight } from 'lucide-react';
+import { useEffect, useMemo, useState, memo } from 'react';
+
+const FULL_TEXT = `A Master's in Computer Science from UNC Charlotte, backed by hands-on experience turning ambitious AI ideas into production-grade systems — from RAG pipelines and LLM-powered assistants to agentic voice applications and cloud-native data infrastructure. I don't just write the code; I own the problem end-to-end and see it through to a shipped product. Currently applying that at the intersection of AI and financial services, where the stakes are real and the problems are hard.`;
+
+// Isolated component — only this re-renders during typing, nothing else
+const TypingParagraph = memo(() => {
+  const [displayed, setDisplayed] = useState('');
+  const [done, setDone] = useState(false);
+
+  useEffect(() => {
+    let i = 0;
+    const start = setTimeout(() => {
+      const interval = setInterval(() => {
+        i += 1;
+        setDisplayed(FULL_TEXT.slice(0, i));
+        if (i >= FULL_TEXT.length) {
+          clearInterval(interval);
+          setDone(true);
+        }
+      }, 55);
+      return () => clearInterval(interval);
+    }, 800);
+    return () => clearTimeout(start);
+  }, []);
+
+  return (
+    <p className="text-gray-300 text-lg md:text-xl max-w-4xl mx-auto mb-12 leading-relaxed animate-fade-in min-h-[8rem]">
+      {displayed}
+      {!done && (
+        <span className="inline-block w-[2px] h-[1.1em] bg-blue-400 ml-[1px] align-middle animate-pulse" />
+      )}
+    </p>
+  );
+});
 
 const HeroSection = () => {
+  // Memoized so Math.random() only runs once
+  const dots = useMemo(() =>
+    Array.from({ length: 50 }, (_, i) => ({
+      id: i,
+      left: `${Math.random() * 100}%`,
+      top: `${Math.random() * 100}%`,
+      delay: `${Math.random() * 10}s`,
+      duration: `${7 + Math.random() * 4}s`,
+    })),
+  []);
+
   const scrollToSection = (sectionId: string) => {
     const element = document.getElementById(sectionId);
     if (element) {
@@ -13,15 +58,15 @@ const HeroSection = () => {
     <section id="home" className="min-h-screen flex items-center justify-center relative overflow-hidden">
       {/* Animated background dots */}
       <div className="absolute inset-0 opacity-20">
-        {[...Array(50)].map((_, i) => (
+        {dots.map((dot) => (
           <div
-            key={i}
+            key={dot.id}
             className="absolute w-1 h-1 bg-blue-400 rounded-full animate-float"
             style={{
-              left: `${Math.random() * 100}%`,
-              top: `${Math.random() * 100}%`,
-              animationDelay: `${Math.random() * 3}s`,
-              animationDuration: `${3 + Math.random() * 2}s`
+              left: dot.left,
+              top: dot.top,
+              animationDelay: dot.delay,
+              animationDuration: dot.duration,
             }}
           />
         ))}
@@ -50,12 +95,7 @@ const HeroSection = () => {
           </span>
         </h1>
 
-        <p className="text-gray-300 text-lg md:text-xl max-w-4xl mx-auto mb-12 leading-relaxed animate-fade-in">
-          A Master's in Computer Science from UNC Charlotte, backed by hands-on experience turning ambitious AI ideas into
-          production-grade systems — from RAG pipelines and LLM-powered assistants to agentic voice applications and
-          cloud-native data infrastructure. I don't just write the code; I own the problem end-to-end and see it through to a shipped product.
-          Currently applying that at the intersection of AI and financial services, where the stakes are real and the problems are hard.
-        </p>
+        <TypingParagraph />
 
         <div className="flex flex-col sm:flex-row gap-6 justify-center items-center animate-fade-in">
           <button

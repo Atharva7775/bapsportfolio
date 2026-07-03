@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      width: 1200px;
+      height: 630px;
+      overflow: hidden;
+      background: #0a0a0f;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    /* Background orbs */
+    .orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(80px);
+      opacity: 0.25;
+    }
+    .orb-1 { width: 500px; height: 500px; background: #3b82f6; top: -150px; left: -100px; }
+    .orb-2 { width: 400px; height: 400px; background: #8b5cf6; bottom: -120px; right: -80px; }
+    .orb-3 { width: 300px; height: 300px; background: #ec4899; top: 50%; left: 55%; }
+
+    /* Dot grid */
+    .dots {
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(circle, rgba(255,255,255,0.06) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+
+    .content {
+      position: relative;
+      z-index: 10;
+      padding: 0 80px;
+      width: 100%;
+    }
+
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(139,92,246,0.15);
+      border: 1px solid rgba(139,92,246,0.4);
+      color: #c4b5fd;
+      font-size: 15px;
+      font-weight: 600;
+      padding: 6px 18px;
+      border-radius: 999px;
+      margin-bottom: 28px;
+      letter-spacing: 0.02em;
+    }
+
+    .tag-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #a78bfa;
+    }
+
+    h1 {
+      font-size: 68px;
+      font-weight: 800;
+      color: #ffffff;
+      line-height: 1.1;
+      margin-bottom: 24px;
+      letter-spacing: -0.02em;
+    }
+
+    h1 .gradient {
+      background: linear-gradient(90deg, #60a5fa, #a78bfa);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    p {
+      font-size: 22px;
+      color: #9ca3af;
+      max-width: 700px;
+      line-height: 1.6;
+      margin-bottom: 40px;
+    }
+
+    .footer {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+    }
+
+    .pill {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      color: #e5e7eb;
+      font-size: 14px;
+      font-weight: 500;
+      padding: 8px 20px;
+      border-radius: 999px;
+    }
+
+    .url {
+      font-size: 15px;
+      color: #6b7280;
+      margin-left: auto;
+      letter-spacing: 0.01em;
+    }
+  </style>
+</head>
+<body>
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+  <div class="dots"></div>
+
+  <div class="content">
+    <div class="tag">
+      <span class="tag-dot"></span>
+      Open to AI &amp; Data Roles
+    </div>
+
+    <h1>
+      Atharva Bapat<br/>
+      <span class="gradient">AI Systems Engineer</span>
+    </h1>
+
+    <p>
+      RAG pipelines · LLM applications · Agentic voice AI · Cloud-native data infrastructure · Financial services
+    </p>
+
+    <div class="footer">
+      <span class="pill">AWS Bedrock</span>
+      <span class="pill">LangChain</span>
+      <span class="pill">OpenAI</span>
+      <span class="pill">Python</span>
+      <span class="url">bapsportfolio.netlify.app</span>
+    </div>
+  </div>
+</body>
+</html>
