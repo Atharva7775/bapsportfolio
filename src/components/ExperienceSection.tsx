@@ -1,4 +1,6 @@
 import { Briefcase } from 'lucide-react';
+import SectionHeading from '@/components/SectionHeading';
+import TechBadgeList from '@/components/TechBadge';
 
 const ExperienceSection = () => {
   const experiences = [
@@ -46,12 +48,12 @@ const ExperienceSection = () => {
   return (
     <section id="experience" className="py-20">
       <div className="max-w-6xl mx-auto px-6">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
-            My <span className="text-purple-400">Experience</span>
-          </h2>
-          <div className="w-24 h-1 bg-gradient-to-r from-purple-500 to-pink-500 mx-auto rounded-full"></div>
-        </div>
+        <SectionHeading
+          title="My"
+          highlight="Experience"
+          highlightColor="text-purple-400"
+          gradient="from-purple-500 to-pink-500"
+        />
 
         <div className="relative">
           {/* Timeline line */}
@@ -90,14 +92,7 @@ const ExperienceSection = () => {
                     </ul>
                     
                     <div className="flex flex-wrap gap-2">
-                      {exp.technologies.map((tech, techIndex) => (
-                        <span
-                          key={techIndex}
-                          className="px-3 py-1 bg-purple-600/20 text-purple-300 rounded-full text-sm border border-purple-500/30"
-                        >
-                          {tech}
-                        </span>
-                      ))}
+                      <TechBadgeList technologies={exp.technologies} color="purple" />
                     </div>
                   </div>
                 </div>

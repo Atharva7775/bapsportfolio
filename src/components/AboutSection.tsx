@@ -1,16 +1,17 @@
 
 import { User, Database } from 'lucide-react';
+import SectionHeading from '@/components/SectionHeading';
 
 const AboutSection = () => {
   return (
     <section id="about" className="py-20 bg-black/20">
       <div className="max-w-6xl mx-auto px-6">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
-            About <span className="text-blue-400">Me</span>
-          </h2>
-          <div className="w-24 h-1 bg-gradient-to-r from-blue-500 to-purple-500 mx-auto rounded-full"></div>
-        </div>
+        <SectionHeading
+          title="About"
+          highlight="Me"
+          highlightColor="text-blue-400"
+          gradient="from-blue-500 to-purple-500"
+        />
 
         <div className="grid md:grid-cols-2 gap-12 items-center">
           <div className="space-y-6">
