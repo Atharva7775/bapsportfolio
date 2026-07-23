@@ -1,5 +1,19 @@
 import { Database, ArrowRight } from 'lucide-react';
 
+const FALLBACK_IMAGE =
+  "data:image/svg+xml;charset=UTF-8," +
+  encodeURIComponent(
+    `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600"><rect width="100%" height="100%" fill="#1f2937"/><text x="50%" y="50%" fill="#6b7280" font-family="sans-serif" font-size="28" text-anchor="middle" dominant-baseline="middle">Image unavailable</text></svg>`
+  );
+
+const handleImageError = (event: React.SyntheticEvent<HTMLImageElement>) => {
+  const img = event.currentTarget;
+  if (img.src !== FALLBACK_IMAGE) {
+    console.error(`Failed to load project image: ${img.src}`);
+    img.src = FALLBACK_IMAGE;
+  }
+};
+
 const ProjectsSection = () => {
   const projects = [
     {
@@ -64,6 +78,7 @@ const ProjectsSection = () => {
                 <img
                   src={project.image}
                   alt={project.title}
+                  onError={handleImageError}
                   className="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-300"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-gray-900 via-transparent to-transparent opacity-60"></div>

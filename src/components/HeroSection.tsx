@@ -11,8 +11,9 @@ const TypingParagraph = memo(() => {
 
   useEffect(() => {
     let i = 0;
+    let interval: ReturnType<typeof setInterval> | undefined;
     const start = setTimeout(() => {
-      const interval = setInterval(() => {
+      interval = setInterval(() => {
         i += 1;
         setDisplayed(FULL_TEXT.slice(0, i));
         if (i >= FULL_TEXT.length) {
@@ -20,9 +21,11 @@ const TypingParagraph = memo(() => {
           setDone(true);
         }
       }, 55);
-      return () => clearInterval(interval);
     }, 800);
-    return () => clearTimeout(start);
+    return () => {
+      clearTimeout(start);
+      clearInterval(interval);
+    };
   }, []);
 
   return (
