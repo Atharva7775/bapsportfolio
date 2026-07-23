@@ -1,16 +1,14 @@
 
 import { useState } from 'react';
 import { ArrowRight } from 'lucide-react';
+import { scrollToSection } from '@/lib/scroll';
 
 const Header = () => {
   const [activeSection, setActiveSection] = useState('home');
 
-  const scrollToSection = (sectionId: string) => {
+  const navigateTo = (sectionId: string) => {
     setActiveSection(sectionId);
-    const element = document.getElementById(sectionId);
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
-    }
+    scrollToSection(sectionId);
   };
 
   return (
@@ -23,7 +21,7 @@ const Header = () => {
           
           <nav className="hidden md:flex items-center space-x-8">
             <button
-              onClick={() => scrollToSection('home')}
+              onClick={() => navigateTo('home')}
               className={`text-sm transition-colors ${
                 activeSection === 'home' ? 'text-blue-400' : 'text-gray-300 hover:text-white'
               }`}
@@ -31,7 +29,7 @@ const Header = () => {
               Home
             </button>
             <button
-              onClick={() => scrollToSection('about')}
+              onClick={() => navigateTo('about')}
               className={`text-sm transition-colors ${
                 activeSection === 'about' ? 'text-blue-400' : 'text-gray-300 hover:text-white'
               }`}
@@ -39,7 +37,7 @@ const Header = () => {
               About
             </button>
             <button
-              onClick={() => scrollToSection('experience')}
+              onClick={() => navigateTo('experience')}
               className={`text-sm transition-colors ${
                 activeSection === 'experience' ? 'text-blue-400' : 'text-gray-300 hover:text-white'
               }`}
@@ -47,7 +45,7 @@ const Header = () => {
               Experience
             </button>
             <button
-              onClick={() => scrollToSection('projects')}
+              onClick={() => navigateTo('projects')}
               className={`text-sm transition-colors ${
                 activeSection === 'projects' ? 'text-blue-400' : 'text-gray-300 hover:text-white'
               }`}
@@ -57,7 +55,7 @@ const Header = () => {
           </nav>
 
           <button
-            onClick={() => scrollToSection('contact')}
+            onClick={() => navigateTo('contact')}
             className="bg-blue-600/80 hover:bg-blue-600 text-white px-6 py-2 rounded-full transition-all duration-300 flex items-center space-x-2 hover:shadow-lg hover:shadow-blue-500/25"
           >
             <span>Let's Connect</span>

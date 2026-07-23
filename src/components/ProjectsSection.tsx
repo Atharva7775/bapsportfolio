@@ -1,4 +1,6 @@
 import { Database, ArrowRight } from 'lucide-react';
+import SectionHeading from '@/components/SectionHeading';
+import TechBadgeList from '@/components/TechBadge';
 
 const ProjectsSection = () => {
   const projects = [
@@ -46,12 +48,12 @@ const ProjectsSection = () => {
   return (
     <section id="projects" className="py-20 bg-black/20">
       <div className="max-w-7xl mx-auto px-6">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
-            Featured <span className="text-green-400">Projects</span>
-          </h2>
-          <div className="w-24 h-1 bg-gradient-to-r from-green-500 to-blue-500 mx-auto rounded-full"></div>
-        </div>
+        <SectionHeading
+          title="Featured"
+          highlight="Projects"
+          highlightColor="text-green-400"
+          gradient="from-green-500 to-blue-500"
+        />
 
         {/* Featured Projects */}
         <div className="grid md:grid-cols-2 gap-8 mb-16">
@@ -88,14 +90,7 @@ const ProjectsSection = () => {
                 </p>
                 
                 <div className="flex flex-wrap gap-2 mb-4">
-                  {project.technologies.map((tech, techIndex) => (
-                    <span
-                      key={techIndex}
-                      className="px-3 py-1 bg-green-600/20 text-green-300 rounded-full text-sm border border-green-500/30"
-                    >
-                      {tech}
-                    </span>
-                  ))}
+                  <TechBadgeList technologies={project.technologies} color="green" />
                 </div>
 
                 <div className="flex items-center justify-between">

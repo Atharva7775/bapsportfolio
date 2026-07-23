@@ -1,6 +1,7 @@
 
 import { ArrowRight } from 'lucide-react';
 import { useEffect, useMemo, useState, memo } from 'react';
+import { scrollToSection } from '@/lib/scroll';
 
 const FULL_TEXT = `A Master's in Computer Science from UNC Charlotte, backed by hands-on experience turning ambitious AI ideas into production-grade systems — from RAG pipelines and LLM-powered assistants to agentic voice applications and cloud-native data infrastructure. I don't just write the code; I own the problem end-to-end and see it through to a shipped product. Currently applying that at the intersection of AI and financial services, where the stakes are real and the problems are hard.`;
 
@@ -46,13 +47,6 @@ const HeroSection = () => {
       duration: `${7 + Math.random() * 4}s`,
     })),
   []);
-
-  const scrollToSection = (sectionId: string) => {
-    const element = document.getElementById(sectionId);
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
-    }
-  };
 
   return (
     <section id="home" className="min-h-screen flex items-center justify-center relative overflow-hidden">

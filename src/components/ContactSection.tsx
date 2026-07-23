@@ -1,16 +1,17 @@
 
 import { ArrowRight, Contact } from 'lucide-react';
+import SectionHeading from '@/components/SectionHeading';
 
 const ContactSection = () => {
   return (
     <section id="contact" className="py-20">
       <div className="max-w-4xl mx-auto px-6 text-center">
-        <div className="mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
-            Let's <span className="text-pink-400">Connect</span>
-          </h2>
-          <div className="w-24 h-1 bg-gradient-to-r from-pink-500 to-red-500 mx-auto rounded-full"></div>
-        </div>
+        <SectionHeading
+          title="Let's"
+          highlight="Connect"
+          highlightColor="text-pink-400"
+          gradient="from-pink-500 to-red-500"
+        />
 
         <div className="bg-gray-800/40 backdrop-blur-sm rounded-2xl p-8 md:p-12 border border-gray-700/50 hover:border-pink-500/50 transition-all duration-300">
           <div className="flex justify-center mb-6">

@@ -1,4 +1,5 @@
 import { Star, Users, Building2, Zap, CreditCard } from 'lucide-react';
+import SectionHeading from '@/components/SectionHeading';
 
 const ConferenceSection = () => {
   const highlights = [
@@ -29,15 +30,14 @@ const ConferenceSection = () => {
       <div className="max-w-6xl mx-auto px-6">
 
         {/* Section header */}
-        <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
-            Beyond the <span className="text-purple-400">Code</span>
-          </h2>
-          <div className="w-24 h-1 bg-gradient-to-r from-purple-500 to-pink-500 mx-auto rounded-full mb-6"></div>
-          <p className="text-gray-400 text-lg max-w-2xl mx-auto">
-            Stepping into boardrooms, sparking conversations, and representing a vision.
-          </p>
-        </div>
+        <SectionHeading
+          title="Beyond the"
+          highlight="Code"
+          highlightColor="text-purple-400"
+          gradient="from-purple-500 to-pink-500"
+          dividerClassName="mb-6"
+          subtitle="Stepping into boardrooms, sparking conversations, and representing a vision."
+        />
 
         {/* Main conference card */}
         <div className="relative group mb-14">
