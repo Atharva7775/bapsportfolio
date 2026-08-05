@@ -2,7 +2,7 @@
 import { ArrowRight } from 'lucide-react';
 import { useEffect, useMemo, useState, memo } from 'react';
 
-const FULL_TEXT = `A Master's in Computer Science from UNC Charlotte, backed by hands-on experience turning ambitious AI ideas into production-grade systems — from RAG pipelines and LLM-powered assistants to agentic voice applications and cloud-native data infrastructure. I don't just write the code; I own the problem end-to-end and see it through to a shipped product. Currently applying that at the intersection of AI and financial services, where the stakes are real and the problems are hard.`;
+const FULL_TEXT = `Master's graduate in Computer Science from UNC Charlotte with production experience building enterprise-grade AI systems for fintech and financial services. I design and ship end-to-end LLM applications, RAG pipelines, and agentic AI workflows on AWS — from data foundations and prompt evaluation to deployment and CI/CD-enabled delivery. I don't just write code; I turn ambiguous stakeholder needs into scalable products that drive measurable business outcomes.`;
 
 // Isolated component — only this re-renders during typing, nothing else
 const TypingParagraph = memo(() => {

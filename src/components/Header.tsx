@@ -47,6 +47,14 @@ const Header = () => {
               Experience
             </button>
             <button
+              onClick={() => scrollToSection('conference')}
+              className={`text-sm transition-colors ${
+                activeSection === 'conference' ? 'text-blue-400' : 'text-gray-300 hover:text-white'
+              }`}
+            >
+              Beyond the Code
+            </button>
+            <button
               onClick={() => scrollToSection('projects')}
               className={`text-sm transition-colors ${
                 activeSection === 'projects' ? 'text-blue-400' : 'text-gray-300 hover:text-white'

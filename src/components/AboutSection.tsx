@@ -20,13 +20,13 @@ const AboutSection = () => {
             </div>
             
             <p className="text-gray-300 text-lg leading-relaxed">
-              I engineer end-to-end AI systems that solve real business problems — from retrieval-augmented generation pipelines and document intelligence models to agentic voice applications and NLP-powered data assistants. My work spans AWS Bedrock, LangChain, OpenAI, and Azure, with a strong focus on production reliability, explainability, and measurable business impact. Currently a Programmer Analyst applying cutting-edge AI to financial services workflows.
+              I build enterprise-grade AI systems end-to-end for fintech and financial services — from backend data foundations to production AI deployments. My core work includes LLM applications, retrieval-augmented generation pipelines, agentic AI workflows, and context-aware voice systems that solve real business problems at scale.
             </p>
             
             <p className="text-gray-300 text-lg leading-relaxed">
               With a Master's in Computer Science from UNC Charlotte and hands-on experience at Theoremlabs Partners LLC,
-              I've shipped AI systems across the full stack — from data pipelines and model integration to agentic workflows
-              and voice AI — all in production environments where reliability and business impact are non-negotiable.
+              I specialize in translating ambiguous stakeholder requirements into scalable AI products with strong production
+              reliability, rapid experimentation, and measurable business impact.
             </p>
 
             <div className="grid grid-cols-2 gap-6 mt-8">
@@ -67,21 +67,21 @@ const AboutSection = () => {
 
               <div className="bg-gray-800/30 p-6 rounded-lg border border-gray-700/50 hover:border-purple-500/30 transition-all hover:bg-gray-800/50">
                 <h4 className="text-xl font-semibold text-white mb-2">Generative AI & LLM Engineering</h4>
-                <p className="text-gray-300">Building RAG pipelines, agentic AI systems, and voice AI products using LLMs, embeddings, and prompt engineering — from POC to production.</p>
+                <p className="text-gray-300">Building RAG pipelines, Microsoft Copilot-based assistants, and agentic AI products using prompt evaluation, embeddings, and LLM orchestration from POC to production.</p>
                 <div className="flex flex-wrap gap-2 mt-3">
                   <span className="px-3 py-1 bg-purple-600/20 text-purple-300 rounded-full text-sm">LangChain</span>
                   <span className="px-3 py-1 bg-cyan-600/20 text-cyan-300 rounded-full text-sm">AWS Bedrock</span>
-                  <span className="px-3 py-1 bg-red-600/20 text-red-300 rounded-full text-sm">OpenAI</span>
+                  <span className="px-3 py-1 bg-red-600/20 text-red-300 rounded-full text-sm">Microsoft Copilot</span>
                 </div>
               </div>
 
               <div className="bg-gray-800/30 p-6 rounded-lg border border-gray-700/50 hover:border-green-500/30 transition-all hover:bg-gray-800/50">
                 <h4 className="text-xl font-semibold text-white mb-2">MLOps & Cloud AI Infrastructure</h4>
-                <p className="text-gray-300">Deploying and scaling AI workloads on AWS with serverless architectures, event-driven pipelines, and cloud-native tooling built for production reliability.</p>
+                <p className="text-gray-300">Deploying and scaling AI workloads on AWS with serverless architectures, Jenkins and GitLab CI/CD, and event-driven pipelines built for production reliability.</p>
                 <div className="flex flex-wrap gap-2 mt-3">
                   <span className="px-3 py-1 bg-yellow-600/20 text-yellow-300 rounded-full text-sm">AWS Lambda</span>
-                  <span className="px-3 py-1 bg-blue-600/20 text-blue-300 rounded-full text-sm">Step Functions</span>
-                  <span className="px-3 py-1 bg-gray-600/20 text-gray-300 rounded-full text-sm">EventBridge</span>
+                  <span className="px-3 py-1 bg-blue-600/20 text-blue-300 rounded-full text-sm">Jenkins</span>
+                  <span className="px-3 py-1 bg-gray-600/20 text-gray-300 rounded-full text-sm">GitLab CI/CD</span>
                 </div>
               </div>
             </div>

@@ -3,20 +3,20 @@ import { Briefcase } from 'lucide-react';
 const ExperienceSection = () => {
   const experiences = [
     {
-      title: "Programmer Analyst",
+      title: "Forward Deployed Engineer",
       company: "Theoremlabs Partners LLC",
       period: "Sep 2024 - Present",
       location: "Charlotte, NC",
       description: [
-        "Improved scalability and reduced operational costs by deploying serverless architectures using AWS Lambda, Step Functions, API Gateway, S3, SQS, and SNS to handle varying workloads efficiently without managing infrastructure",
-        "Engineered data-driven APIs that powered personalisation features across internal platforms, enabling intelligent content and recommendation delivery that improved user engagement and streamlined business operations",
-        "Built a self-serve question answer bot with Microsoft Copilot Studio leveraging domain-specific embeddings and LLM integration, boosting advisor decision-making efficiency by 60% through faster access to relevant information",
-        "Designed SQL views to improve insight accessibility for stakeholders, making it easier for non-technical teams to query and analyze data without complex SQL knowledge",
-        "Performed data mapping by fetching JSON messages from RabbitMQ via API, using the extracted fields to build additional API calls to retrieve client's actual data and map it accurately across different systems for seamless integration",
-        "Designing and developing AI accelerators and Proof-of-Concepts (POCs) that rapidly prototype emerging AI capabilities, enabling the team to evaluate new technologies quickly and translate promising ideas into production-ready solutions",
-        "Leading development of Promptline, an AI voice agent product built with ElevenLabs and web scraping that autonomously handles high-volume industry workflows over call — end-to-end, from intelligence gathering to task execution — while also owning the design of its core conversation and automation workflows"
+        "Partnered directly with the CTO, technical stakeholders, and customer-facing teams to convert ambiguous business requirements into prompt engineering frameworks and production AI deployment plans",
+        "Built a full-load data pipeline that ingests and standardizes 20+ CSV datasets daily using Python automation and schema mapping, eliminating manual reporting workflows and improving data reliability for fintech clients",
+        "Architected RabbitMQ-based real-time integration pipelines to generate augmented datasets for ML training and evaluation, improving downstream analytical accuracy and system scalability",
+        "Reduced time-to-production by deploying and managing AI feature pipelines through AWS serverless services, Jenkins, and GitLab CI/CD, removing release bottlenecks in model and feature delivery",
+        "Built a Microsoft Copilot-powered agentic AI assistant with RAG and prompt evaluation, reducing enterprise knowledge retrieval time by 60% for financial advisors",
+        "Designed and developed reusable AI accelerator POCs to speed up experimentation and de-risk enterprise AI adoption for prospective fintech clients",
+        "Leading Promptline development: building AI voice agent workflows with ElevenLabs and web-scraped knowledge bases to enable context-aware, multi-step enterprise task execution over calls"
       ],
-      technologies: ["Python", "AWS Lambda", "Step Functions", "API Gateway", "S3", "SQS", "SNS", "Microsoft Copilot Studio", "SQL", "RabbitMQ", "ElevenLabs", "AI Voice Agents"]
+      technologies: ["Python", "AWS Lambda", "AWS API Gateway", "S3", "Jenkins", "GitLab CI/CD", "Microsoft Copilot", "RAG", "Prompt Engineering", "SQL", "RabbitMQ", "ElevenLabs", "AI Voice Agents"]
     },
     {
       title: "Instructional Assistant",
@@ -30,14 +30,14 @@ const ExperienceSection = () => {
       technologies: ["Python", "PowerBI"]
     },
     {
-      title: "Software Developer",
+      title: "Software Developer Intern",
       company: "Persistent Systems",
       period: "Jan 2022 - Jun 2022",
       location: "Pune, India",
       description: [
-        "Architected and delivered a real-time infrastructure observability platform using React, TypeScript, and AWS APIs, giving engineering teams live visibility into system health, resource utilization, and performance metrics through an interactive dashboard",
-        "Enabled dynamic infrastructure observability by building React + TypeScript dashboards integrated with AWS APIs for real-time monitoring, allowing teams to visualize system health, performance metrics, and resource utilization in an interactive interface",
-        "Ensured secure and flexible data access by implementing AWS API Gateway over Lambda APIs, allowing users to retrieve data by custom time ranges while preserving privacy through proper authentication and authorization mechanisms"
+        "Partnered with customer engineering teams to define business use cases and build React + TypeScript dashboards for real-time infrastructure observability",
+        "Designed secure and scalable API Gateway-Lambda integrations to support proof-of-concept deployments and technical demos",
+        "Accelerated adoption of cloud and AI/ML solutions by improving observability, access control, and technical readiness across customer-facing workflows"
       ],
       technologies: ["React", "TypeScript", "AWS API Gateway", "AWS Lambda", "Python"]
     }
